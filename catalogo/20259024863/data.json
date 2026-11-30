@@ -11,10 +11,10 @@
     "costo_envio": 0.0,
     "hora_desde": 9,
     "hora_hasta": 20,
-    "abierto": false
+    "abierto": true
   },
-  "actualizado": "20/11/2026 22:21",
-  "total_productos": 284,
+  "actualizado": "30/11/2026 17:56",
+  "total_productos": 285,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -25,6 +25,16 @@
       "entrega": 4000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Soporte tv Movil",
+      "precio": 25000.0,
+      "categoria": "TV",
+      "imagen_url": "imgs/Soporte TV movil.jpeg",
+      "descripcion": "",
+      "entrega": 13000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Pendrive 64 gb",
@@ -95,6 +105,16 @@
       "entrega": 45300.0,
       "cant_cuotas": 9,
       "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Ventilador 3 en 1 18",
+      "precio": 72000.0,
+      "categoria": "Electrodomesticos Hogar",
+      "imagen_url": "imgs/Ventilador 3 en 1 118.jpeg",
+      "descripcion": "",
+      "entrega": 24000.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Set Termo y tazas",
@@ -305,6 +325,16 @@
       "entrega": 14700.0,
       "cant_cuotas": 3,
       "monto_cuota": 10100.0
+    },
+    {
+      "nombre": "Ventilador 10 Pulgadas",
+      "precio": 56000.0,
+      "categoria": "Electrodomesticos Hogar",
+      "imagen_url": "imgs/Ventilador 10 pulgadas.jpg",
+      "descripcion": "",
+      "entrega": 18500.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 12500.0
     },
     {
       "nombre": "Pizarra Magica multicolor",
@@ -685,16 +715,6 @@
       "entrega": 14000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Cubrecama con funda alcoyana 2p",
-      "precio": 55000.0,
-      "categoria": "E8-Acolchados y Mantas",
-      "imagen_url": "imgs/Cubrecama con funda Gemma 2p.jpg",
-      "descripcion": "",
-      "entrega": 18100.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 12300.0
     },
     {
       "nombre": "matero palma",
@@ -1197,16 +1217,6 @@
       "monto_cuota": 10000.0
     },
     {
-      "nombre": "Bolso Termico rayado",
-      "precio": 6500.0,
-      "categoria": "C5-Conservadoras y Termolares",
-      "imagen_url": "imgs/bolso termico rayado.jpg",
-      "descripcion": "",
-      "entrega": 6500.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
       "nombre": "Bombilla bombi pop",
       "precio": 1600.0,
       "categoria": "D1-Mates",
@@ -1245,6 +1255,16 @@
       "entrega": 17000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Android TV Stick",
+      "precio": 65000.0,
+      "categoria": "A7-Televisores",
+      "imagen_url": "imgs/Android TV stick.jpg",
+      "descripcion": "",
+      "entrega": 21400.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 10900.0
     },
     {
       "nombre": "Velas aromaticas",
@@ -1427,6 +1447,16 @@
       "monto_cuota": 0.0
     },
     {
+      "nombre": "Torno para uñas Mercedes",
+      "precio": 45000.0,
+      "categoria": "Cuidado personal mujer",
+      "imagen_url": "imgs/Torno para uñas OM.jpeg",
+      "descripcion": "",
+      "entrega": 15000.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 10000.0
+    },
+    {
       "nombre": "Cubrecama Blanco Tritel 2P",
       "precio": 60000.0,
       "categoria": "E8-Acolchados y Mantas",
@@ -1498,13 +1528,13 @@
     },
     {
       "nombre": "Battery Pack Iphone",
-      "precio": 20000.0,
+      "precio": 28000.0,
       "categoria": "A2-Celulares Otros",
       "imagen_url": "imgs/Cargador portatil iph.jpg",
       "descripcion": "",
-      "entrega": 10000.0,
+      "entrega": 14000.0,
       "cant_cuotas": 1,
-      "monto_cuota": 10000.0
+      "monto_cuota": 14000.0
     },
     {
       "nombre": "Microfono corbatero",
@@ -1515,16 +1545,6 @@
       "entrega": 15000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Bateria de cocina mango desmontable",
-      "precio": 115000.0,
-      "categoria": "Cocina y Bazar",
-      "imagen_url": "imgs/Bateria de cocina.jpeg",
-      "descripcion": "5 piezas",
-      "entrega": 38000.0,
-      "cant_cuotas": 7,
-      "monto_cuota": 11000.0
     },
     {
       "nombre": "Freidora de aire Vitta 8L Digital",
@@ -1638,13 +1658,13 @@
     },
     {
       "nombre": "Power Bank Lambo tech 24000mAh",
-      "precio": 22000.0,
-      "categoria": "A2-Celulares Otros",
+      "precio": 26000.0,
+      "categoria": "Electronicos",
       "imagen_url": "imgs/Power Bank Lambo tech.jpeg",
       "descripcion": "",
-      "entrega": 10000.0,
+      "entrega": 13000.0,
       "cant_cuotas": 1,
-      "monto_cuota": 12000.0
+      "monto_cuota": 13000.0
     },
     {
       "nombre": "Anafe de camping",
@@ -1675,16 +1695,6 @@
       "entrega": 10000.0,
       "cant_cuotas": 1,
       "monto_cuota": 18000.0
-    },
-    {
-      "nombre": "Taladro Inalambrico Winco 21vmax",
-      "precio": 130000.0,
-      "categoria": "B9-Herramientas Electricas",
-      "imagen_url": "imgs/Taladro Inalambrico 21V Winco.jpeg",
-      "descripcion": "",
-      "entrega": 42800.0,
-      "cant_cuotas": 8,
-      "monto_cuota": 10900.0
     },
     {
       "nombre": "Plancha Seca Winco w33",
@@ -2358,13 +2368,13 @@
     },
     {
       "nombre": "Balanza personal",
-      "precio": 22000.0,
+      "precio": 25000.0,
       "categoria": "Cuidado Personal",
       "imagen_url": "imgs/Balanza personal ogaan.jpeg",
       "descripcion": "",
-      "entrega": 10000.0,
+      "entrega": 12500.0,
       "cant_cuotas": 1,
-      "monto_cuota": 12000.0
+      "monto_cuota": 12500.0
     },
     {
       "nombre": "Fundas para almohadon",
@@ -2443,16 +2453,6 @@
       "imagen_url": "",
       "descripcion": "",
       "entrega": 1500.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Matero rectangular",
-      "precio": 15000.0,
-      "categoria": "Termos y Mates",
-      "imagen_url": "imgs/Matero rectangular.jpeg",
-      "descripcion": "",
-      "entrega": 15000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -2707,7 +2707,7 @@
       "monto_cuota": 15000.0
     },
     {
-      "nombre": "Set ollas mango desmontable",
+      "nombre": "Set ollas mango desmontable 9pcs",
       "precio": 199000.0,
       "categoria": "Cocina y Bazar",
       "imagen_url": "imgs/Set ollas mango desmontable 9 pcs.jpeg",
@@ -2745,16 +2745,6 @@
       "entrega": 96400.0,
       "cant_cuotas": 16,
       "monto_cuota": 12100.0
-    },
-    {
-      "nombre": "Bordeadora electrica Winco W9003",
-      "precio": 120000.0,
-      "categoria": "Herramientas electricas",
-      "imagen_url": "imgs/Bordeadora electrica winco.jpeg",
-      "descripcion": "",
-      "entrega": 40000.0,
-      "cant_cuotas": 8,
-      "monto_cuota": 10000.0
     },
     {
       "nombre": "Secador de pelo winco W4192",
@@ -2798,13 +2788,13 @@
     },
     {
       "nombre": "Colchon + Base 2 plazas",
-      "precio": 600000.0,
+      "precio": 630000.0,
       "categoria": "Muebles",
       "imagen_url": "imgs/Colchon mas base.jpeg",
       "descripcion": "",
-      "entrega": 200000.0,
+      "entrega": 207600.0,
       "cant_cuotas": 16,
-      "monto_cuota": 25000.0
+      "monto_cuota": 26400.0
     },
     {
       "nombre": "Amaca colgante con almohadones",
@@ -2815,16 +2805,6 @@
       "entrega": 151800.0,
       "cant_cuotas": 16,
       "monto_cuota": 19200.0
-    },
-    {
-      "nombre": "Colchon Cannon Princess 1 Plaza",
-      "precio": 315000.0,
-      "categoria": "Colchones y Sommiers",
-      "imagen_url": "imgs/Colchon Cannon princess.jpeg",
-      "descripcion": "",
-      "entrega": 103800.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 13200.0
     },
     {
       "nombre": "Sillon Cama",
@@ -2855,6 +2835,36 @@
       "entrega": 30000.0,
       "cant_cuotas": 6,
       "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Colchon flexigom 1 plaza",
+      "precio": 450000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Colchon flexigom 1p.jpeg",
+      "descripcion": "",
+      "entrega": 149200.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 18800.0
+    },
+    {
+      "nombre": "Base",
+      "precio": 130000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Colchon flexigom 1p (2).jpeg",
+      "descripcion": "",
+      "entrega": 42800.0,
+      "cant_cuotas": 8,
+      "monto_cuota": 10900.0
+    },
+    {
+      "nombre": "Power Bank Lambo Tech 25.000mah",
+      "precio": 40000.0,
+      "categoria": "Electronicos",
+      "imagen_url": "imgs/Power Bank Lambo tech 25_000 mah.jpeg",
+      "descripcion": "",
+      "entrega": 14000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13000.0
     }
   ]
 }
