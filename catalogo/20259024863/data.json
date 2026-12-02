@@ -13,8 +13,8 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "30/11/2026 17:56",
-  "total_productos": 285,
+  "actualizado": "02/12/2026 18:00",
+  "total_productos": 290,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -689,7 +689,7 @@
     {
       "nombre": "Linterna tactica recagable P50",
       "precio": 22000.0,
-      "categoria": "",
+      "categoria": "Camping",
       "imagen_url": "imgs/Linterna tactica.jpg",
       "descripcion": "",
       "entrega": 10000.0,
@@ -958,21 +958,21 @@
     },
     {
       "nombre": "Cable RCA AV-plug",
-      "precio": 2500.0,
+      "precio": 4000.0,
       "categoria": "A9-Electronica Otros",
       "imagen_url": "imgs/Cable RCA AV.jpg",
       "descripcion": "",
-      "entrega": 2500.0,
+      "entrega": 4000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
     {
       "nombre": "Cable RCA audio-plug",
-      "precio": 2000.0,
+      "precio": 4000.0,
       "categoria": "A9-Electronica Otros",
       "imagen_url": "imgs/Cable RCA audio-plug.jpg",
       "descripcion": "",
-      "entrega": 2000.0,
+      "entrega": 4000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -1023,16 +1023,6 @@
       "imagen_url": "imgs/Mate aluminio color liso.jpg",
       "descripcion": "",
       "entrega": 9000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Mate de aluminio negro futbol",
-      "precio": 7000.0,
-      "categoria": "D1-Mates",
-      "imagen_url": "imgs/Mate aluminio negro futbol.jpg",
-      "descripcion": "",
-      "entrega": 7000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -1528,13 +1518,13 @@
     },
     {
       "nombre": "Battery Pack Iphone",
-      "precio": 28000.0,
+      "precio": 30000.0,
       "categoria": "A2-Celulares Otros",
       "imagen_url": "imgs/Cargador portatil iph.jpg",
       "descripcion": "",
-      "entrega": 14000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 14000.0
+      "entrega": 10000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Microfono corbatero",
@@ -1705,16 +1695,6 @@
       "entrega": 14700.0,
       "cant_cuotas": 3,
       "monto_cuota": 10100.0
-    },
-    {
-      "nombre": "Linterna busca huella OM",
-      "precio": 28000.0,
-      "categoria": "",
-      "imagen_url": "imgs/Linterna busca huella om.jpeg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 18000.0
     },
     {
       "nombre": "Afeitadora profesional Winco W830",
@@ -1947,6 +1927,16 @@
       "monto_cuota": 0.0
     },
     {
+      "nombre": "Gazebo sin paredes",
+      "precio": 180000.0,
+      "categoria": "C8-Jardin y Camping Otros",
+      "imagen_url": "imgs/Gazebo sin paredes.jpg",
+      "descripcion": "",
+      "entrega": 60000.0,
+      "cant_cuotas": 12,
+      "monto_cuota": 10000.0
+    },
+    {
       "nombre": "Panel solar Cargador celular",
       "precio": 16000.0,
       "categoria": "A2-Celulares Otros",
@@ -2057,14 +2047,24 @@
       "monto_cuota": 0.0
     },
     {
+      "nombre": "Parlantes para auto PERVOI 5 pulgadas",
+      "precio": 54000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/parlante para auto pervoi.jpeg",
+      "descripcion": "",
+      "entrega": 17700.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 12100.0
+    },
+    {
       "nombre": "Parlante Big Sound 4x2",
       "precio": 34000.0,
       "categoria": "Audio",
       "imagen_url": "imgs/Parlante Bigsound 4x2.jpeg",
       "descripcion": "",
-      "entrega": 11200.0,
+      "entrega": 14000.0,
       "cant_cuotas": 2,
-      "monto_cuota": 11400.0
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Auricular M25",
@@ -2217,16 +2217,6 @@
       "monto_cuota": 10400.0
     },
     {
-      "nombre": "Cable tipo C a C iphone",
-      "precio": 4000.0,
-      "categoria": "Celulares",
-      "imagen_url": "",
-      "descripcion": "",
-      "entrega": 4000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
       "nombre": "Mesa de cafe",
       "precio": 45000.0,
       "categoria": "Muebles",
@@ -2362,9 +2352,9 @@
       "categoria": "Audio",
       "imagen_url": "imgs/Radio carga solar KBroad.jpeg",
       "descripcion": "",
-      "entrega": 11600.0,
+      "entrega": 15000.0,
       "cant_cuotas": 2,
-      "monto_cuota": 11700.0
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Balanza personal",
@@ -2865,6 +2855,66 @@
       "entrega": 14000.0,
       "cant_cuotas": 2,
       "monto_cuota": 13000.0
+    },
+    {
+      "nombre": "Pileta inflable rectangular 262x275x56",
+      "precio": 130000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta inflable rectangular 262x175x56 (2).jpeg",
+      "descripcion": "",
+      "entrega": 42800.0,
+      "cant_cuotas": 8,
+      "monto_cuota": 10900.0
+    },
+    {
+      "nombre": "Pileta inflafle rectangular 305x183x56",
+      "precio": 170000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta inflable rectangular 305x183x56.jpeg",
+      "descripcion": "",
+      "entrega": 55600.0,
+      "cant_cuotas": 11,
+      "monto_cuota": 10400.0
+    },
+    {
+      "nombre": "Cabina de uñas 120W",
+      "precio": 60000.0,
+      "categoria": "Cuidado personal mujer",
+      "imagen_url": "imgs/Cabina de uñas 120W.jpeg",
+      "descripcion": "",
+      "entrega": 20000.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Linterna de alto alcance",
+      "precio": 35000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Lintena de alto alcance.jpeg",
+      "descripcion": "",
+      "entrega": 11600.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 11700.0
+    },
+    {
+      "nombre": "Luz de emergencia 30 led",
+      "precio": 16000.0,
+      "categoria": "Electronicos",
+      "imagen_url": "imgs/Luz de emergencia 30 led.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Pileta infantil",
+      "precio": 16000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta infantil.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
     }
   ]
 }
