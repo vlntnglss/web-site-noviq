@@ -1628,18 +1628,76 @@
     // publicó el catálogo: publicado a la noche, el carrito quedaba cerrado al
     // otro día en pleno horario (prueba con un cliente, 19/10/2026). Se calcula
     // acá con la hora de Argentina, con la misma regla que pedidos.en_horario()
-    // del POS: desde >= hasta es «todo el día».
+    // del POS.
+    //
+    // Dic 2026 — NOVIQ Rest manda `turnos` (los que haga falta: mediodía y
+    // noche) y `dias` (los que se trabaja, "1234567", 1 = lunes). Un turno que
+    // termina antes de empezar cruza la medianoche y es la noche del día en que
+    // empieza. Un catálogo sin `turnos` (el POS, o un Rest de antes) sigue con
+    // las dos horas de siempre: desde >= hasta es «todo el día».
+    const _min = h => { const [a, b] = String(h || '').split(':').map(Number); return a * 60 + (b || 0); };
+
+    function ahoraAR() {
+      try {
+        const partes = {};
+        new Intl.DateTimeFormat('en-US', {
+          weekday: 'short', hour: 'numeric', minute: 'numeric', hourCycle: 'h23',
+          timeZone: 'America/Argentina/Buenos_Aires' })
+          .formatToParts(new Date()).forEach(p => { partes[p.type] = p.value; });
+        const dia = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].indexOf(partes.weekday) + 1;
+        return { dia, min: Number(partes.hour) * 60 + Number(partes.minute) };
+      } catch (e) {
+        const d = new Date();
+        return { dia: ((d.getDay() + 6) % 7) + 1, min: d.getHours() * 60 + d.getMinutes() };
+      }
+    }
+
+    const conTurnos = () => Array.isArray(pedCfg.turnos);
+    const diasAbre = () => String(pedCfg.dias || '1234567');
+
+    function abiertoEn(dia, min) {
+      const ayer = ((dia + 5) % 7) + 1;
+      const abre = d => diasAbre().includes(String(d));
+      if (!pedCfg.turnos.length) return abre(dia);
+      return pedCfg.turnos.some(t => {
+        const d = _min(t.desde), h = _min(t.hasta);
+        if (d < h) return abre(dia) && d <= min && min < h;
+        return (min >= d && abre(dia)) || (min < h && abre(ayer));
+      });
+    }
+
     function tomaPedidosAhora() {
+      if (conTurnos()) { const a = ahoraAR(); return abiertoEn(a.dia, a.min); }
       const desde = Number(pedCfg.hora_desde), hasta = Number(pedCfg.hora_hasta);
       if (!Number.isFinite(desde) || !Number.isFinite(hasta)) return !!pedCfg.abierto;
       if (desde >= hasta) return true;
-      let hora;
-      try {
-        hora = Number(new Intl.DateTimeFormat('es-AR', {
-          hour: 'numeric', hourCycle: 'h23',
-          timeZone: 'America/Argentina/Buenos_Aires' }).format(new Date()));
-      } catch (e) { hora = new Date().getHours(); }
-      return desde <= hora && hora < hasta;
+      return desde <= Math.floor(ahoraAR().min / 60) && Math.floor(ahoraAR().min / 60) < hasta;
+    }
+
+    // Cuándo se vuelve a tomar pedidos: «hoy a las 20:00», «mañana a las
+    // 12:00», «el jueves a las 12:00». Vacío si no hay turnos para saberlo.
+    function proximaApertura() {
+      if (!conTurnos()) return '';
+      const a = ahoraAR();
+      const nombres = ['lunes', 'martes', 'miércoles', 'jueves', 'viernes', 'sábado', 'domingo'];
+      const inicios = pedCfg.turnos.length ? pedCfg.turnos.map(t => _min(t.desde)) : [0];
+      for (let n = 0; n <= 7; n++) {
+        const dia = ((a.dia - 1 + n) % 7) + 1;
+        if (!diasAbre().includes(String(dia))) continue;
+        const prox = inicios.filter(m => n > 0 || m > a.min).sort((x, y) => x - y)[0];
+        if (prox === undefined) continue;
+        const hora = `${String(Math.floor(prox / 60)).padStart(2, '0')}:${String(prox % 60).padStart(2, '0')}`;
+        const cuando = n === 0 ? 'hoy' : n === 1 ? 'mañana' : `el ${nombres[dia - 1]}`;
+        return pedCfg.turnos.length ? `${cuando} a las ${hora}` : cuando;   // sin turnos: el día entero
+      }
+      return '';
+    }
+
+    // El horario para leer. Rest lo manda armado («Mar a Dom, de 12:00 a 15:00
+    // y de 20:00 a 00:30»); el POS, solo las dos horas.
+    function textoHorario() {
+      if (pedCfg.horario_texto) return pedCfg.horario_texto;
+      return `de ${pedCfg.hora_desde}:00 a ${pedCfg.hora_hasta}:00`;
     }
 
     function initPedidos() {
@@ -1660,7 +1718,7 @@
       const chips = [];
       const ico = d => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
       if (!tomaPedidosAhora()) {
-        chips.push(`<span class="hero-chip">${ico('<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>')}Pedidos de ${pedCfg.hora_desde}:00 a ${pedCfg.hora_hasta}:00</span>`);
+        chips.push(`<span class="hero-chip">${ico('<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>')}${proximaApertura() ? `Tomamos pedidos ${proximaApertura()}` : `Pedidos ${textoHorario()}`}</span>`);
       }
       $('hero-entrega').innerHTML = chips.join('');
     }
@@ -1807,7 +1865,7 @@
 
       const cerrado = !tomaPedidosAhora();
       foot.innerHTML = `
-        ${cerrado ? avisoHtml('warn', `Ahora mismo no estamos tomando pedidos. Se toman de ${pedCfg.hora_desde}:00 a ${pedCfg.hora_hasta}:00 — podés dejar el pedido armado y enviarlo cuando abramos.`) : ''}
+        ${cerrado ? avisoHtml('warn', `Ahora mismo no estamos tomando pedidos.${proximaApertura() ? ` Volvemos ${proximaApertura()}.` : ''} Horario: ${textoHorario()}. Podés dejar el pedido armado y enviarlo cuando abramos.`) : ''}
         <div class="cart-tot-fila total"><span>Total</span><span>${fmt(subtotal())}</span></div>
         <button class="btn-full" type="button" id="cart-continuar" ${cerrado ? 'disabled' : ''}>
           Continuar con el pedido
