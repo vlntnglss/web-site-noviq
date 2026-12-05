@@ -1,6 +1,7 @@
 {
   "cliente": "23450345849",
   "nombre_local": "La Isla Restaurante",
+  "logo_url": "",
   "usa_planes": false,
   "wpp_numero": "",
   "pedidos": {
@@ -8,33 +9,253 @@
     "endpoint": "https://api.noviq-app.com/pedido/NQ8379B49256",
     "envio": true,
     "zona": "",
-    "costo_envio": 4000.0,
-    "hora_desde": 9,
-    "hora_hasta": 20,
-    "abierto": true
+    "costo_envio": 0.0,
+    "turnos": [
+      {
+        "desde": "11:00",
+        "hasta": "15:00"
+      },
+      {
+        "desde": "19:00",
+        "hasta": "23:00"
+      }
+    ],
+    "dias": "1234567",
+    "horario_texto": "Todos los días, de 11:00 a 15:00 y de 19:00 a 23:00",
+    "hora_desde": 11,
+    "hora_hasta": 23,
+    "abierto": false
   },
   "rest": {
     "carta": true,
     "disponibilidad": "https://api.noviq-app.com/disponibilidad/NQ8379B49256",
     "reservas": {
       "activas": true,
-      "hora_desde": 11,
-      "hora_hasta": 23,
+      "hora_desde": 10,
+      "hora_hasta": 21,
       "max_personas": 10,
-      "dias": 30,
+      "dias": 10,
       "endpoint": "https://api.noviq-app.com/reserva/NQ8379B49256"
     },
     "ofertas": [],
     "pedidos_salon": false
   },
-  "actualizado": "01/11/2026 16:16",
-  "total_productos": 1,
+  "actualizado": "05/12/2026 00:31",
+  "total_productos": 27,
   "productos": [
     {
-      "id": 1,
-      "nombre": "Lomo Completo",
+      "id": 2,
+      "nombre": "Milanesa simple (ternera/pollo)",
+      "precio": 18000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 3,
+      "nombre": "Milanesa a la napolitana",
       "precio": 22000.0,
-      "categoria": "",
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 4,
+      "nombre": "Milanesa a caballo",
+      "precio": 20000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 5,
+      "nombre": "Milanesa napolitana a caballo",
+      "precio": 25000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 6,
+      "nombre": "Sánguche de milanesa completo",
+      "precio": 22000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 7,
+      "nombre": "Lomito completo",
+      "precio": 22000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 8,
+      "nombre": "Hamburguesa La Isla",
+      "precio": 19000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 9,
+      "nombre": "Hamburguesa simple",
+      "precio": 17000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 10,
+      "nombre": "Papas con cheddar",
+      "precio": 15000.0,
+      "categoria": "Minutas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 11,
+      "nombre": "Sorrentinos de rúcula, jamón crudo y parmesano",
+      "precio": 20000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 12,
+      "nombre": "Sorrentinos de ternera braseada al malbec",
+      "precio": 20000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 13,
+      "nombre": "Sorrentinos de jamón y queso",
+      "precio": 18000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 14,
+      "nombre": "Panzotis de calabaza y nuez",
+      "precio": 18000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 15,
+      "nombre": "Panzotis caprese",
+      "precio": 18000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 16,
+      "nombre": "Ravioles de verdura",
+      "precio": 18000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 17,
+      "nombre": "Ravioles de pollo y hongos de pino",
+      "precio": 20000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 18,
+      "nombre": "Ñoquis / Tallarines",
+      "precio": 17000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Consultar salsas"
+    },
+    {
+      "id": 19,
+      "nombre": "Lomo al champiñón",
+      "precio": 28000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 20,
+      "nombre": "Lomo completo al plato",
+      "precio": 20000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 21,
+      "nombre": "Pollo grillado al limón",
+      "precio": 18000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 22,
+      "nombre": "Filet de merluza",
+      "precio": 18000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 23,
+      "nombre": "Rabas",
+      "precio": 30000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 24,
+      "nombre": "Flan casero con dulce de leche y crema",
+      "precio": 4000.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 25,
+      "nombre": "Peras al malbec",
+      "precio": 4000.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 26,
+      "nombre": "Helados",
+      "precio": 4000.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 27,
+      "nombre": "Chocotorta",
+      "precio": 3000.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 28,
+      "nombre": "Oreo",
+      "precio": 3000.0,
+      "categoria": "Postres",
       "imagen_url": "",
       "descripcion": ""
     }
