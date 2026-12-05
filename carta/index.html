@@ -1046,7 +1046,8 @@
         <span class="rotulo" style="margin-top:14px">Hora</span>
         ${turnos.map(t => {
           const horas = horasDe(t, res.fecha);
-          return `<div class="turno-nom">${esc(t.nombre || '')}</div>` + (horas.length
+          // Con un solo turno no hace falta decir cuál es.
+          return (turnos.length > 1 ? `<div class="turno-nom">${esc(t.nombre || '')}</div>` : '') + (horas.length
             ? `<div class="horas">${horas.map(h => `<button type="button" class="hora${h === res.hora ? ' sel' : ''}" data-hora="${h}" aria-pressed="${h === res.hora}">${h}</button>`).join('')}</div>`
             : '<div class="ayuda">Ya pasó este turno.</div>');
         }).join('') || '<div class="ayuda">No hay días con lugar para reservar.</div>'}
