@@ -1212,6 +1212,13 @@
         const res = await fetch(url);
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
+        // Dic 2026 — un restaurante (NOVIQ Rest) tiene su propia carta:
+        // carta/index.html. Un QR o un enlace viejo que apunta acá se manda
+        // allá con los mismos parámetros (?cliente=…&mesa=…).
+        if (data.rest && data.rest.carta) {
+          location.replace('../carta/' + location.search);
+          return;
+        }
         catalogMeta = data;
         allProducts = data.productos || [];
         init();
