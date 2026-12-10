@@ -12,10 +12,10 @@
     "costo_envio": 0.0,
     "hora_desde": 9,
     "hora_hasta": 20,
-    "abierto": false
+    "abierto": true
   },
-  "actualizado": "03/12/2026 20:51",
-  "total_productos": 289,
+  "actualizado": "10/12/2026 19:38",
+  "total_productos": 293,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -59,23 +59,23 @@
     },
     {
       "nombre": "Tira Neon 5mtr",
-      "precio": 21000.0,
+      "precio": 22000.0,
       "categoria": "Electronicos",
       "imagen_url": "imgs/Imagen de WhatsApp 2024-05-18 a las 11.23.15_3bb290c0.jpg",
       "descripcion": "",
-      "entrega": 10000.0,
+      "entrega": 11000.0,
       "cant_cuotas": 1,
-      "monto_cuota": 11000.0
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Cepilladora Omaha 650W",
-      "precio": 89500.0,
+      "precio": 140000.0,
       "categoria": "Herramientas",
       "imagen_url": "imgs/Cepilladora Omaha 650w.jpeg",
       "descripcion": "",
-      "entrega": 29500.0,
-      "cant_cuotas": 6,
-      "monto_cuota": 10000.0
+      "entrega": 46400.0,
+      "cant_cuotas": 9,
+      "monto_cuota": 10400.0
     },
     {
       "nombre": "Secador de pelo Winco W98",
@@ -106,16 +106,6 @@
       "entrega": 24000.0,
       "cant_cuotas": 4,
       "monto_cuota": 12000.0
-    },
-    {
-      "nombre": "Set Termo y tazas",
-      "precio": 20000.0,
-      "categoria": "Termos y Mates",
-      "imagen_url": "",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 10000.0
     },
     {
       "nombre": "Mate Criollo",
@@ -356,6 +346,16 @@
       "entrega": 11000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Matero Caja simil cuero",
+      "precio": 29000.0,
+      "categoria": "D2-Equipos de Mate",
+      "imagen_url": "imgs/Matero caja Premium.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 19000.0
     },
     {
       "nombre": "Mate Pampa Chico",
@@ -738,16 +738,6 @@
       "monto_cuota": 15000.0
     },
     {
-      "nombre": "Recortador de barba W816",
-      "precio": 38000.0,
-      "categoria": "cuidado personal Hombre",
-      "imagen_url": "imgs/Recortador de barba W816.jpg",
-      "descripcion": "",
-      "entrega": 12400.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 12800.0
-    },
-    {
       "nombre": "Cortapelo Winco W821",
       "precio": 38000.0,
       "categoria": "cuidado personal Hombre",
@@ -756,16 +746,6 @@
       "entrega": 12400.0,
       "cant_cuotas": 2,
       "monto_cuota": 12800.0
-    },
-    {
-      "nombre": "Cortapelo Afeitador W826",
-      "precio": 30000.0,
-      "categoria": "cuidado personal Hombre",
-      "imagen_url": "imgs/Cortapelo Afeitador W826.jpg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 10000.0
     },
     {
       "nombre": "Mate acero stanley",
@@ -946,6 +926,56 @@
       "entrega": 41200.0,
       "cant_cuotas": 8,
       "monto_cuota": 10600.0
+    },
+    {
+      "nombre": "Mate Camionero Acero",
+      "precio": 30000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Mate camionero acero.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Mate imperial alpaca",
+      "precio": 40000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Mate imperial Alpaca.jpg",
+      "descripcion": "",
+      "entrega": 13200.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13400.0
+    },
+    {
+      "nombre": "Mate Imperial algarrobo",
+      "precio": 32000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Mate Imperial Algarrobo.jpeg",
+      "descripcion": "",
+      "entrega": 10600.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10700.0
+    },
+    {
+      "nombre": "Mate camionero algarrobo",
+      "precio": 20000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Mate camionero algarrobo.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Mate imperial acero",
+      "precio": 38000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Imperial acero.jpg",
+      "descripcion": "",
+      "entrega": 12400.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 12800.0
     },
     {
       "nombre": "Tender Vertical tres pisos",
@@ -1378,6 +1408,16 @@
       "monto_cuota": 0.0
     },
     {
+      "nombre": "Mate Torpedo acero",
+      "precio": 32000.0,
+      "categoria": "D1-Mates",
+      "imagen_url": "imgs/Mate torpedo acero.jpg",
+      "descripcion": "",
+      "entrega": 10600.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10700.0
+    },
+    {
       "nombre": "Termo Lumilagro Luminox 1L",
       "precio": 72000.0,
       "categoria": "C9-Termos",
@@ -1599,13 +1639,13 @@
     },
     {
       "nombre": "Carpa 3 personas 2,00x1,50x1,15",
-      "precio": 45000.0,
+      "precio": 50000.0,
       "categoria": "C7-Carpas",
       "imagen_url": "imgs/Carpa para 3 personas.jpeg",
       "descripcion": "",
-      "entrega": 14700.0,
+      "entrega": 16400.0,
       "cant_cuotas": 3,
-      "monto_cuota": 10100.0
+      "monto_cuota": 11200.0
     },
     {
       "nombre": "Colchon inflable 2 P SIN INFLADOR",
@@ -1629,23 +1669,23 @@
     },
     {
       "nombre": "Carpa Domo hexagonal 5 personas 2,70x2,30x1,60",
-      "precio": 185000.0,
+      "precio": 199000.0,
       "categoria": "C8-Jardin y Camping Otros",
       "imagen_url": "imgs/Carpa Domo hexagonal 4P.jpeg",
       "descripcion": "",
-      "entrega": 61400.0,
-      "cant_cuotas": 12,
+      "entrega": 65100.0,
+      "cant_cuotas": 13,
       "monto_cuota": 10300.0
     },
     {
       "nombre": "Carpa autoarmable 6 personas 2,50x2,50x165m",
-      "precio": 130000.0,
+      "precio": 145000.0,
       "categoria": "C8-Jardin y Camping Otros",
       "imagen_url": "imgs/Carpa Automatica 6 personas.jpg",
       "descripcion": "",
-      "entrega": 42800.0,
-      "cant_cuotas": 8,
-      "monto_cuota": 10900.0
+      "entrega": 47800.0,
+      "cant_cuotas": 9,
+      "monto_cuota": 10800.0
     },
     {
       "nombre": "Power Bank Lambo tech 24000mAh",
@@ -1768,16 +1808,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Microfono inalambrico caja negra",
-      "precio": 34000.0,
-      "categoria": "A5-Parlantes",
-      "imagen_url": "imgs/Microfono inalambrico caja negra.jpg",
-      "descripcion": "",
-      "entrega": 11200.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 11400.0
-    },
-    {
       "nombre": "Soporte celu para espejo",
       "precio": 9000.0,
       "categoria": "A8-Audio para Vehículos",
@@ -1799,11 +1829,11 @@
     },
     {
       "nombre": "Vaso Durax 400cc x4",
-      "precio": 6500.0,
+      "precio": 8000.0,
       "categoria": "D8-Vajilla y Artículos de Servir",
       "imagen_url": "imgs/Vasos durax x4.jpg",
       "descripcion": "",
-      "entrega": 6500.0,
+      "entrega": 8000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -1826,16 +1856,6 @@
       "entrega": 7500.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Funda para sofa 3 cuerpos",
-      "precio": 65000.0,
-      "categoria": "Blanqueria",
-      "imagen_url": "imgs/Funda para sofa 3 cuerpos.jpg",
-      "descripcion": "",
-      "entrega": 21400.0,
-      "cant_cuotas": 4,
-      "monto_cuota": 10900.0
     },
     {
       "nombre": "Set de utensilios Suka",
@@ -2074,16 +2094,6 @@
       "imagen_url": "imgs/Mouse inalambrico transparente .jpeg",
       "descripcion": "",
       "entrega": 15000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Cabezal carga rapida 45W",
-      "precio": 10000.0,
-      "categoria": "Celulares",
-      "imagen_url": "imgs/Cabezal 45W carga rapida.jpeg",
-      "descripcion": "",
-      "entrega": 10000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -2454,16 +2464,6 @@
       "imagen_url": "imgs/Bandejas diseños.jpeg",
       "descripcion": "De madera con diseños",
       "entrega": 8000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Sahumerio Tao premium",
-      "precio": 4000.0,
-      "categoria": "",
-      "imagen_url": "",
-      "descripcion": "",
-      "entrega": 4000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -2878,16 +2878,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Tecno Spark Go3",
-      "precio": 370000.0,
-      "categoria": "Celulares",
-      "imagen_url": "imgs/Tecno spark go3.jpeg",
-      "descripcion": "64gb",
-      "entrega": 122000.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 15500.0
-    },
-    {
       "nombre": "Honor X6d",
       "precio": 470000.0,
       "categoria": "Celulares",
@@ -2906,6 +2896,56 @@
       "entrega": 133000.0,
       "cant_cuotas": 16,
       "monto_cuota": 17000.0
+    },
+    {
+      "nombre": "Silla Nordica",
+      "precio": 89900.0,
+      "categoria": "Muebles",
+      "imagen_url": "imgs/Silla Nordica.jpeg",
+      "descripcion": "",
+      "entrega": 29900.0,
+      "cant_cuotas": 6,
+      "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Mate ranchero blanco",
+      "precio": 39000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Mate ranchero blanco.jpeg",
+      "descripcion": "",
+      "entrega": 13000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13000.0
+    },
+    {
+      "nombre": "Mate imperial alpaca con base bolita",
+      "precio": 56000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Mate imperial alpaca con base bolita.jpeg",
+      "descripcion": "",
+      "entrega": 18500.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 12500.0
+    },
+    {
+      "nombre": "Matera Charrua",
+      "precio": 32000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Matero Charrua.jpeg",
+      "descripcion": "En marron y negro",
+      "entrega": 10600.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10700.0
+    },
+    {
+      "nombre": "Matero Cuero",
+      "precio": 63000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Matero cuero.jpeg",
+      "descripcion": "negro",
+      "entrega": 20600.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 10600.0
     }
   ]
 }
