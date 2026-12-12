@@ -1,0 +1,1037 @@
+{
+  "cliente": "27366495490",
+  "nombre_local": "El Sauce Comedor",
+  "logo_url": "",
+  "usa_planes": false,
+  "wpp_numero": "",
+  "pedidos": {
+    "activos": false
+  },
+  "rest": {
+    "carta": true,
+    "disponibilidad": "https://api.noviq-app.com/disponibilidad/NQE5D3C73256",
+    "reservas": {
+      "activas": false,
+      "hora_desde": 20,
+      "hora_hasta": 23,
+      "max_personas": 10,
+      "dias": 30,
+      "turnos": [
+        {
+          "nombre": "Noche",
+          "desde": "20:00",
+          "hasta": "22:30"
+        }
+      ],
+      "dias_semana": "1234567",
+      "endpoint": "https://api.noviq-app.com/reserva/NQE5D3C73256"
+    },
+    "llamado": "https://api.noviq-app.com/llamado/NQE5D3C73256",
+    "ofertas": [],
+    "pedidos_salon": false
+  },
+  "actualizado": "11/12/2026 21:18",
+  "total_productos": 125,
+  "productos": [
+    {
+      "id": 1,
+      "nombre": "Papas fritas clásicas",
+      "precio": 7800.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 2,
+      "nombre": "Papas a la provenzal",
+      "precio": 9200.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Papas y provenzal."
+    },
+    {
+      "id": 3,
+      "nombre": "Papas con cheddar",
+      "precio": 9200.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, queso cheddar y panceta."
+    },
+    {
+      "id": 4,
+      "nombre": "Papas al verdeo",
+      "precio": 9200.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, salsa de verdeo y queso rallado."
+    },
+    {
+      "id": 5,
+      "nombre": "Tabla de fiambres (2 personas)",
+      "precio": 20500.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Jamón cocido, queso tybo, roquefort, aceitunas, jamón crudo, salamín."
+    },
+    {
+      "id": 6,
+      "nombre": "Tabla de mar",
+      "precio": 29000.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Rabas, langostinos rebozados, merluza, dip untable."
+    },
+    {
+      "id": 7,
+      "nombre": "Tabla de pastas fritas",
+      "precio": 21500.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": "Mix de pastas de la casa fritas, dip untable."
+    },
+    {
+      "id": 8,
+      "nombre": "Rabas a la romana (entrada)",
+      "precio": 28500.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 9,
+      "nombre": "Omelette de jamón y queso",
+      "precio": 9500.0,
+      "categoria": "Entradas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 10,
+      "nombre": "Empanada dulce",
+      "precio": 3000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, pasas de uva."
+    },
+    {
+      "id": 11,
+      "nombre": "Empanada dulce (docena)",
+      "precio": 22000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, pasas de uva."
+    },
+    {
+      "id": 12,
+      "nombre": "Empanada salada",
+      "precio": 3000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, aceitunas."
+    },
+    {
+      "id": 13,
+      "nombre": "Empanada salada (docena)",
+      "precio": 22000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, aceitunas."
+    },
+    {
+      "id": 14,
+      "nombre": "Empanada caprese",
+      "precio": 3200.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Albahaca, tomate, muzzarella y aceitunas."
+    },
+    {
+      "id": 15,
+      "nombre": "Empanada caprese (docena)",
+      "precio": 23000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Albahaca, tomate, muzzarella y aceitunas."
+    },
+    {
+      "id": 16,
+      "nombre": "Empanada árabe",
+      "precio": 3200.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, limón, pimientos."
+    },
+    {
+      "id": 17,
+      "nombre": "Empanada árabe (docena)",
+      "precio": 23000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, limón, pimientos."
+    },
+    {
+      "id": 18,
+      "nombre": "Empanada de pollo",
+      "precio": 3000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne de pollo, cebolla, pimientos."
+    },
+    {
+      "id": 19,
+      "nombre": "Empanada de pollo (docena)",
+      "precio": 22000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne de pollo, cebolla, pimientos."
+    },
+    {
+      "id": 20,
+      "nombre": "Empanada de jamón y queso",
+      "precio": 3000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Jamón, queso tybo."
+    },
+    {
+      "id": 21,
+      "nombre": "Empanada de jamón y queso (docena)",
+      "precio": 22000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Jamón, queso tybo."
+    },
+    {
+      "id": 22,
+      "nombre": "Empanada criolla de la casa",
+      "precio": 3000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, cebolla de verdeo, huevo."
+    },
+    {
+      "id": 23,
+      "nombre": "Empanada criolla de la casa (docena)",
+      "precio": 22000.0,
+      "categoria": "Empanadas",
+      "imagen_url": "",
+      "descripcion": "Carne molida, cebolla, cebolla de verdeo, huevo."
+    },
+    {
+      "id": 24,
+      "nombre": "Ñoquis de papa",
+      "precio": 17000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 25,
+      "nombre": "Tallarines al huevo",
+      "precio": 17000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 26,
+      "nombre": "Ravioles de calabaza y espinaca",
+      "precio": 19500.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 27,
+      "nombre": "Ravioles de pollo y muzzarella",
+      "precio": 20500.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 28,
+      "nombre": "Sorrentinos de jamón y queso",
+      "precio": 20500.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 29,
+      "nombre": "Sorrentinos de salmón",
+      "precio": 22000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 30,
+      "nombre": "Sorrentinos de camarones",
+      "precio": 22000.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 31,
+      "nombre": "Canelones de pollo y espinaca",
+      "precio": 20500.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 32,
+      "nombre": "Lasagna de carne",
+      "precio": 21800.0,
+      "categoria": "Pastas",
+      "imagen_url": "",
+      "descripcion": "Con salsa a elección."
+    },
+    {
+      "id": 33,
+      "nombre": "Milanesa simple con guarnición",
+      "precio": 18500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, puré o ensalada."
+    },
+    {
+      "id": 34,
+      "nombre": "Milanesa napolitana con guarnición",
+      "precio": 20500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Jamón, muzzarella, salsa y morrón."
+    },
+    {
+      "id": 35,
+      "nombre": "Milanesa suiza con guarnición",
+      "precio": 19500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella y especias."
+    },
+    {
+      "id": 36,
+      "nombre": "Milanesa a caballo con guarnición",
+      "precio": 20500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "2 huevos fritos; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 37,
+      "nombre": "Milanesa primavera con guarnición",
+      "precio": 21500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, jamón, salsa, arvejas, huevos, morrón."
+    },
+    {
+      "id": 38,
+      "nombre": "Milanesa rúcula con guarnición",
+      "precio": 21500.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, salsa, jamón, sardo, rúcula, morrón."
+    },
+    {
+      "id": 39,
+      "nombre": "Milanesa de pechuga con guarnición",
+      "precio": 18200.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, puré o ensalada."
+    },
+    {
+      "id": 40,
+      "nombre": "Milanesa de pechuga napolitana con guarnición",
+      "precio": 19800.0,
+      "categoria": "Milanesas",
+      "imagen_url": "",
+      "descripcion": "Salsa, jamón, muzzarella, morrón."
+    },
+    {
+      "id": 41,
+      "nombre": "Bife de chorizo con guarnición",
+      "precio": 28000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, puré o ensalada."
+    },
+    {
+      "id": 42,
+      "nombre": "Bife de chorizo al verdeo con guarnición",
+      "precio": 29000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Papas fritas, puré o ensalada."
+    },
+    {
+      "id": 43,
+      "nombre": "Pollo arrollado con guarnición",
+      "precio": 22000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Con salsa de verdeo; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 44,
+      "nombre": "Pechuga a la plancha con guarnición",
+      "precio": 21800.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Con salsa de verdeo; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 45,
+      "nombre": "Tacos mexicanos x2",
+      "precio": 16000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Pollo y carne de vaca con 2 salsas."
+    },
+    {
+      "id": 46,
+      "nombre": "Tortilla de papa",
+      "precio": 16000.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Papas y huevos."
+    },
+    {
+      "id": 47,
+      "nombre": "Tortilla de papa rellena",
+      "precio": 17500.0,
+      "categoria": "Platos especiales",
+      "imagen_url": "",
+      "descripcion": "Papas, huevos, jamón, muzzarella."
+    },
+    {
+      "id": 48,
+      "nombre": "Merluza a la romana",
+      "precio": 23000.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con crema de limón; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 49,
+      "nombre": "Merluza al verdeo",
+      "precio": 24000.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Salsa de verdeo; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 50,
+      "nombre": "Pejerrey a la romana",
+      "precio": 23500.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con crema de limón; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 51,
+      "nombre": "Pejerrey al verdeo",
+      "precio": 24500.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Salsa de verdeo; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 52,
+      "nombre": "Rabas a la romana",
+      "precio": 27000.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con papas fritas, puré o ensalada."
+    },
+    {
+      "id": 53,
+      "nombre": "Pacú",
+      "precio": 29000.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con salteado de verduras; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 54,
+      "nombre": "Langostinos rebozados",
+      "precio": 28500.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con papas fritas, puré o ensalada."
+    },
+    {
+      "id": 55,
+      "nombre": "Trucha",
+      "precio": 29500.0,
+      "categoria": "Pescados",
+      "imagen_url": "",
+      "descripcion": "Con salteado de verduras; papas fritas, puré o ensalada."
+    },
+    {
+      "id": 56,
+      "nombre": "Ensalada mixta",
+      "precio": 6800.0,
+      "categoria": "Ensaladas",
+      "imagen_url": "",
+      "descripcion": "Lechuga, tomate y cebolla."
+    },
+    {
+      "id": 57,
+      "nombre": "Ensalada completa",
+      "precio": 6900.0,
+      "categoria": "Ensaladas",
+      "imagen_url": "",
+      "descripcion": "Lechuga, tomate, zanahoria, huevo y cebolla."
+    },
+    {
+      "id": 58,
+      "nombre": "Ensalada de rúcula",
+      "precio": 7100.0,
+      "categoria": "Ensaladas",
+      "imagen_url": "",
+      "descripcion": "Rúcula y queso parmesano."
+    },
+    {
+      "id": 59,
+      "nombre": "Ensalada César con pollo",
+      "precio": 8900.0,
+      "categoria": "Ensaladas",
+      "imagen_url": "",
+      "descripcion": "Lechuga, croutons, pollo, queso, aderezo César."
+    },
+    {
+      "id": 60,
+      "nombre": "Lomito completo",
+      "precio": 16000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "Lomo, jamón, queso, huevo, lechuga, tomate y papas fritas."
+    },
+    {
+      "id": 61,
+      "nombre": "Lomito simple",
+      "precio": 15000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "Lomo, queso, tomate, lechuga y papas fritas."
+    },
+    {
+      "id": 62,
+      "nombre": "Sándwich de milanesa completo",
+      "precio": 16000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "Milanesa, jamón, queso, huevo, tomate, lechuga y papas fritas."
+    },
+    {
+      "id": 63,
+      "nombre": "Sándwich de milanesa simple",
+      "precio": 15000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "Milanesa, queso, tomate, lechuga y papas fritas."
+    },
+    {
+      "id": 64,
+      "nombre": "Hamburguesa pan negro",
+      "precio": 14000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "2 medallones, roquefort, tomate, lechuga y papas fritas."
+    },
+    {
+      "id": 65,
+      "nombre": "Hamburguesa pan de papa",
+      "precio": 14000.0,
+      "categoria": "Sándwiches",
+      "imagen_url": "",
+      "descripcion": "2 medallones, cheddar, panceta, tomate, lechuga, huevo, tybo, jamón y papas fritas."
+    },
+    {
+      "id": 66,
+      "nombre": "Pizza común",
+      "precio": 21000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, orégano, aceitunas verdes."
+    },
+    {
+      "id": 67,
+      "nombre": "Pizza especial",
+      "precio": 23000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, jamón cocido, morrón, aceitunas verdes."
+    },
+    {
+      "id": 68,
+      "nombre": "Pizza de anchoas",
+      "precio": 24000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, anchoas, aceitunas verdes."
+    },
+    {
+      "id": 69,
+      "nombre": "Pizza de roquefort",
+      "precio": 24000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, roquefort, aceitunas verdes."
+    },
+    {
+      "id": 70,
+      "nombre": "Fugazzeta",
+      "precio": 24000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, cebollas, orégano, aceitunas verdes."
+    },
+    {
+      "id": 71,
+      "nombre": "Pizza napolitana",
+      "precio": 24000.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, tomate, oliva."
+    },
+    {
+      "id": 72,
+      "nombre": "Pizza de rúcula",
+      "precio": 27500.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, rúcula, jamón crudo, aceitunas negras."
+    },
+    {
+      "id": 73,
+      "nombre": "Pizza argentina",
+      "precio": 27500.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, papas fritas, huevos fritos, aceitunas."
+    },
+    {
+      "id": 74,
+      "nombre": "Pizza de ananá",
+      "precio": 27500.0,
+      "categoria": "Pizzas",
+      "imagen_url": "",
+      "descripcion": "Muzzarella, ananá, cereza."
+    },
+    {
+      "id": 75,
+      "nombre": "Frutos en almíbar",
+      "precio": 8500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Higo, mamón o zapallo."
+    },
+    {
+      "id": 76,
+      "nombre": "Flan casero",
+      "precio": 7500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 77,
+      "nombre": "Budín de pan",
+      "precio": 7500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 78,
+      "nombre": "Helado",
+      "precio": 6500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Bombón suizo, escocés o casatta."
+    },
+    {
+      "id": 79,
+      "nombre": "Durazno al natural",
+      "precio": 6300.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 80,
+      "nombre": "Queso y dulce",
+      "precio": 6400.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 81,
+      "nombre": "Pavlova con helado",
+      "precio": 8500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Helado y frutas de estación."
+    },
+    {
+      "id": 82,
+      "nombre": "Pavlova frutal",
+      "precio": 8500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Dulce de leche, crema chantilly y frutas de estación."
+    },
+    {
+      "id": 83,
+      "nombre": "Don Pedro simple",
+      "precio": 8500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "1 bocha de helado y whisky."
+    },
+    {
+      "id": 84,
+      "nombre": "Don Pedro doble",
+      "precio": 9200.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "2 bochas de helado y whisky."
+    },
+    {
+      "id": 85,
+      "nombre": "Helado 1 bocha",
+      "precio": 5500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Helado a elección."
+    },
+    {
+      "id": 86,
+      "nombre": "Helado 2 bochas",
+      "precio": 6500.0,
+      "categoria": "Postres",
+      "imagen_url": "",
+      "descripcion": "Helado a elección."
+    },
+    {
+      "id": 87,
+      "nombre": "Agua saborizada 1,5 L",
+      "precio": 8500.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 88,
+      "nombre": "Agua saborizada 500 ml",
+      "precio": 4500.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 89,
+      "nombre": "Gaseosa línea Coca-Cola 1,5 L",
+      "precio": 8200.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": "Coca, Sprite o Fanta."
+    },
+    {
+      "id": 90,
+      "nombre": "Gaseosa línea Coca-Cola 500 ml",
+      "precio": 4200.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": "Coca, Sprite o Fanta."
+    },
+    {
+      "id": 91,
+      "nombre": "Paso de los Toros 1,5 L",
+      "precio": 7900.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 92,
+      "nombre": "Agua mineral 1,5 L",
+      "precio": 5900.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 93,
+      "nombre": "Agua / Soda",
+      "precio": 3900.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 94,
+      "nombre": "Limonada 500 ml",
+      "precio": 4900.0,
+      "categoria": "Bebidas sin alcohol",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 95,
+      "nombre": "Quilmes 1 L",
+      "precio": 10500.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 96,
+      "nombre": "Quilmes Negra 1 L",
+      "precio": 10800.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 97,
+      "nombre": "Schneider 1 L",
+      "precio": 10800.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 98,
+      "nombre": "Stella Artois 1 L",
+      "precio": 13200.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 99,
+      "nombre": "Quilmes Negra lata 473 ml",
+      "precio": 5900.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 100,
+      "nombre": "Schneider lata 473 ml",
+      "precio": 5700.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 101,
+      "nombre": "Heineken lata 473 ml",
+      "precio": 6800.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 102,
+      "nombre": "Stella Artois lata 473 ml",
+      "precio": 6500.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 103,
+      "nombre": "Corona 710 ml",
+      "precio": 13800.0,
+      "categoria": "Cervezas",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 104,
+      "nombre": "Estancia Mendoza tinto 3/4",
+      "precio": 9100.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 105,
+      "nombre": "Don Valentín 3/4",
+      "precio": 11200.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 106,
+      "nombre": "Cafayate tinto 3/4",
+      "precio": 14800.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 107,
+      "nombre": "Santa Julia tinto 3/4",
+      "precio": 14500.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 108,
+      "nombre": "Alma Mora 3/4",
+      "precio": 16100.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 109,
+      "nombre": "Otro Loco Más 3/4",
+      "precio": 12200.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 110,
+      "nombre": "Cordero con Piel de Lobo",
+      "precio": 12500.0,
+      "categoria": "Vino tinto",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 111,
+      "nombre": "Etchart Privado Torrontés 3/4",
+      "precio": 10900.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 112,
+      "nombre": "Estancia Mendoza dulce 3/4",
+      "precio": 9900.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 113,
+      "nombre": "Chacabuco 3/4",
+      "precio": 14100.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 114,
+      "nombre": "Dilema dulce 3/4",
+      "precio": 12900.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 115,
+      "nombre": "Estancia Mendoza blanco 3/4",
+      "precio": 9400.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 116,
+      "nombre": "Santa Julia dulce 3/4",
+      "precio": 17900.0,
+      "categoria": "Vino blanco",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 117,
+      "nombre": "Fernet con coca",
+      "precio": 8100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Fernet Branca y Coca-Cola."
+    },
+    {
+      "id": 118,
+      "nombre": "Gancia",
+      "precio": 8100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Gancia, Sprite, tónica o soda y limón."
+    },
+    {
+      "id": 119,
+      "nombre": "Gin tonic",
+      "precio": 9100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Gin Gordon's, agua tónica y limón."
+    },
+    {
+      "id": 120,
+      "nombre": "Campari tonic",
+      "precio": 9100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Campari, agua tónica y naranja."
+    },
+    {
+      "id": 121,
+      "nombre": "Campari con naranja",
+      "precio": 9100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Campari y jugo de naranja."
+    },
+    {
+      "id": 122,
+      "nombre": "Negroni",
+      "precio": 9100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": "Gin Gordon's, Campari y Carpano Rosso."
+    },
+    {
+      "id": 123,
+      "nombre": "Whisky White Horse",
+      "precio": 8100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 124,
+      "nombre": "Johnnie Walker Red Label",
+      "precio": 9100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": ""
+    },
+    {
+      "id": 125,
+      "nombre": "Johnnie Walker Black Label",
+      "precio": 10100.0,
+      "categoria": "Cócteles",
+      "imagen_url": "",
+      "descripcion": ""
+    }
+  ]
+}
