@@ -14,8 +14,8 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "10/12/2026 19:38",
-  "total_productos": 293,
+  "actualizado": "12/12/2026 11:16",
+  "total_productos": 302,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -48,6 +48,16 @@
       "monto_cuota": 14000.0
     },
     {
+      "nombre": "Aro led con tripode",
+      "precio": 25000.0,
+      "categoria": "Electronicos",
+      "imagen_url": "imgs/Aro Led con tripode.jpg",
+      "descripcion": "",
+      "entrega": 12500.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12500.0
+    },
+    {
       "nombre": "Tira de led blanca 5m",
       "precio": 10000.0,
       "categoria": "Electronicos",
@@ -76,6 +86,16 @@
       "entrega": 46400.0,
       "cant_cuotas": 9,
       "monto_cuota": 10400.0
+    },
+    {
+      "nombre": "Reposera Plegable",
+      "precio": 40000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/reposera plegable director.jpeg",
+      "descripcion": "Negro, azul verde y bordo",
+      "entrega": 14000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13000.0
     },
     {
       "nombre": "Secador de pelo Winco W98",
@@ -469,11 +489,11 @@
     },
     {
       "nombre": "Mate madera y aluminio",
-      "precio": 4200.0,
+      "precio": 5000.0,
       "categoria": "D1-Mates",
       "imagen_url": "imgs/Imagen de WhatsApp 2024-06-04 a las 23.34.26_91600140.jpg",
       "descripcion": "",
-      "entrega": 4200.0,
+      "entrega": 5000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -858,16 +878,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Aro led rgb",
-      "precio": 22000.0,
-      "categoria": "Electronicos",
-      "imagen_url": "imgs/Aro Led RGB.jpg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 12000.0
-    },
-    {
       "nombre": "Adaptador Bluetooth",
       "precio": 5000.0,
       "categoria": "A9-Electronica Otros",
@@ -1236,6 +1246,16 @@
       "entrega": 30000.0,
       "cant_cuotas": 6,
       "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Caja de tubos 46 pcs",
+      "precio": 24000.0,
+      "categoria": "C1-Herramientas Manuales",
+      "imagen_url": "imgs/Set de Herramientas Alpina 46pcz.jpg",
+      "descripcion": "",
+      "entrega": 12000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Bombilla bombi pop",
@@ -1648,16 +1668,6 @@
       "monto_cuota": 11200.0
     },
     {
-      "nombre": "Colchon inflable 2 P SIN INFLADOR",
-      "precio": 81000.0,
-      "categoria": "",
-      "imagen_url": "imgs/Colchon inflable 2p con inflador.jpg",
-      "descripcion": "",
-      "entrega": 26500.0,
-      "cant_cuotas": 5,
-      "monto_cuota": 10900.0
-    },
-    {
       "nombre": "Colchon inflable 1P SIN INFLADOR",
       "precio": 51000.0,
       "categoria": "C8-Jardin y Camping Otros",
@@ -1998,6 +2008,16 @@
       "monto_cuota": 12800.0
     },
     {
+      "nombre": "Auricular Time JS25",
+      "precio": 20000.0,
+      "categoria": "A3-Auriculares",
+      "imagen_url": "imgs/Auricular Time JS25.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 10000.0
+    },
+    {
       "nombre": "Organizadores de vidrio y bambu x3",
       "precio": 23000.0,
       "categoria": "Cocina y Bazar",
@@ -2196,16 +2216,6 @@
       "entrega": 15000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Soldadora Daewoo",
-      "precio": 140000.0,
-      "categoria": "Herramientas",
-      "imagen_url": "imgs/Soldadora Daewoo.jpeg",
-      "descripcion": "",
-      "entrega": 46400.0,
-      "cant_cuotas": 9,
-      "monto_cuota": 10400.0
     },
     {
       "nombre": "Mesa de cafe",
@@ -2946,6 +2956,86 @@
       "entrega": 20600.0,
       "cant_cuotas": 4,
       "monto_cuota": 10600.0
+    },
+    {
+      "nombre": "Inflador portatil Air Pump",
+      "precio": 68000.0,
+      "categoria": "Herramientas electricas",
+      "imagen_url": "imgs/Inflador portatil co 2 baterias.jpeg",
+      "descripcion": "Multi funcion",
+      "entrega": 22400.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 11400.0
+    },
+    {
+      "nombre": "Parlante Only Caracas",
+      "precio": 22000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante only caracas.jpeg",
+      "descripcion": "",
+      "entrega": 11000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 11000.0
+    },
+    {
+      "nombre": "Auricular con cable tipo c",
+      "precio": 5000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Auricular con cable tipo C.jpeg",
+      "descripcion": "",
+      "entrega": 5000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Auricular Q86",
+      "precio": 16000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Auricular Q86.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Cargador Hytoshi 168w",
+      "precio": 16000.0,
+      "categoria": "Electronicos",
+      "imagen_url": "",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Cargador Time 45W",
+      "precio": 16000.0,
+      "categoria": "Electronicos",
+      "imagen_url": "imgs/Cargador Time 45W.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Reposera plegable sin apoyabrazos",
+      "precio": 40000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Silla Plegable.jpeg",
+      "descripcion": "Blanco",
+      "entrega": 14000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13000.0
+    },
+    {
+      "nombre": "Inflador portatil Melech",
+      "precio": 44000.0,
+      "categoria": "Herramientas electricas",
+      "imagen_url": "imgs/Inflador portatil tubo.jpeg",
+      "descripcion": "",
+      "entrega": 15000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 14500.0
     }
   ]
 }
