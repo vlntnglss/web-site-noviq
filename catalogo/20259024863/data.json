@@ -14,8 +14,8 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "12/12/2026 11:16",
-  "total_productos": 302,
+  "actualizado": "14/12/2026 12:14",
+  "total_productos": 300,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -1568,16 +1568,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Cargador Lets micro USB",
-      "precio": 5000.0,
-      "categoria": "A2-Celulares Otros",
-      "imagen_url": "imgs/Cargador Lets tipo C.jpg",
-      "descripcion": "",
-      "entrega": 5000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
       "nombre": "Battery Pack Iphone",
       "precio": 30000.0,
       "categoria": "A2-Celulares Otros",
@@ -2706,16 +2696,6 @@
       "entrega": 14000.0,
       "cant_cuotas": 2,
       "monto_cuota": 14000.0
-    },
-    {
-      "nombre": "Cortapelo W825",
-      "precio": 47000.0,
-      "categoria": "cuidado personal Hombre",
-      "imagen_url": "imgs/Cortapelo W825.jpeg",
-      "descripcion": "",
-      "entrega": 15500.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 10500.0
     },
     {
       "nombre": "Secador de pelo winco W4192",
