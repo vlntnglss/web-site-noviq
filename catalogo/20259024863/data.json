@@ -14,8 +14,8 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "14/12/2026 12:14",
-  "total_productos": 300,
+  "actualizado": "18/12/2026 18:43",
+  "total_productos": 298,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -119,13 +119,13 @@
     },
     {
       "nombre": "Ventilador 3 en 1 18",
-      "precio": 72000.0,
+      "precio": 78000.0,
       "categoria": "Electrodomesticos Hogar",
       "imagen_url": "imgs/Ventilador 3 en 1 118.jpeg",
       "descripcion": "",
-      "entrega": 24000.0,
-      "cant_cuotas": 4,
-      "monto_cuota": 12000.0
+      "entrega": 25500.0,
+      "cant_cuotas": 5,
+      "monto_cuota": 10500.0
     },
     {
       "nombre": "Mate Criollo",
@@ -218,16 +218,6 @@
       "monto_cuota": 14000.0
     },
     {
-      "nombre": "Cortina Black out textil",
-      "precio": 50000.0,
-      "categoria": "",
-      "imagen_url": "imgs/Cortina black out textil.jpeg",
-      "descripcion": "",
-      "entrega": 16400.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 11200.0
-    },
-    {
       "nombre": "Cortina baño impresa",
       "precio": 18000.0,
       "categoria": "",
@@ -286,16 +276,6 @@
       "entrega": 16000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Toallon Arciel Liviano",
-      "precio": 20000.0,
-      "categoria": "",
-      "imagen_url": "imgs/toallon arciel liviano.jpeg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 10000.0
     },
     {
       "nombre": "Botella Keep",
@@ -689,23 +669,23 @@
     },
     {
       "nombre": "Depiladora Winco W107",
-      "precio": 52000.0,
+      "precio": 56000.0,
       "categoria": "B2-Cuidado Personal Mujer",
       "imagen_url": "imgs/depiladora winco.jpg",
       "descripcion": "",
-      "entrega": 17200.0,
+      "entrega": 18500.0,
       "cant_cuotas": 3,
-      "monto_cuota": 11600.0
+      "monto_cuota": 12500.0
     },
     {
-      "nombre": "Planchita de Nano Titanium Winco",
-      "precio": 54000.0,
+      "nombre": "Planchita de Nano Titanium W100",
+      "precio": 58000.0,
       "categoria": "",
       "imagen_url": "imgs/Planchita Winco.jpg",
       "descripcion": "",
-      "entrega": 17700.0,
+      "entrega": 19000.0,
       "cant_cuotas": 3,
-      "monto_cuota": 12100.0
+      "monto_cuota": 13000.0
     },
     {
       "nombre": "Linterna tactica recagable P50",
@@ -758,6 +738,16 @@
       "monto_cuota": 15000.0
     },
     {
+      "nombre": "Recortador de barba W816",
+      "precio": 38000.0,
+      "categoria": "cuidado personal Hombre",
+      "imagen_url": "imgs/Recortador de barba W816.jpg",
+      "descripcion": "",
+      "entrega": 12400.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 12800.0
+    },
+    {
       "nombre": "Cortapelo Winco W821",
       "precio": 38000.0,
       "categoria": "cuidado personal Hombre",
@@ -766,6 +756,16 @@
       "entrega": 12400.0,
       "cant_cuotas": 2,
       "monto_cuota": 12800.0
+    },
+    {
+      "nombre": "Cortapelo Afeitador W826",
+      "precio": 30000.0,
+      "categoria": "cuidado personal Hombre",
+      "imagen_url": "imgs/Cortapelo Afeitador W826.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Mate acero stanley",
@@ -1139,23 +1139,13 @@
     },
     {
       "nombre": "Licuadora de Mano Winco W1014",
-      "precio": 44000.0,
+      "precio": 45000.0,
       "categoria": "B5-Electrodomesticos Cocina",
       "imagen_url": "imgs/Licuadora de mano winco w1011.jpg",
       "descripcion": "",
-      "entrega": 14400.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 14800.0
-    },
-    {
-      "nombre": "Licuadora de Mano Winco W1012",
-      "precio": 84000.0,
-      "categoria": "B6-Electrodomesticos Hogar",
-      "imagen_url": "imgs/Licuadora de Mano Winco W1012.jpg",
-      "descripcion": "",
-      "entrega": 27500.0,
-      "cant_cuotas": 5,
-      "monto_cuota": 11300.0
+      "entrega": 14700.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 10100.0
     },
     {
       "nombre": "Cafetera Winco w1932 12 Tazas",
@@ -1246,16 +1236,6 @@
       "entrega": 30000.0,
       "cant_cuotas": 6,
       "monto_cuota": 10000.0
-    },
-    {
-      "nombre": "Caja de tubos 46 pcs",
-      "precio": 24000.0,
-      "categoria": "C1-Herramientas Manuales",
-      "imagen_url": "imgs/Set de Herramientas Alpina 46pcz.jpg",
-      "descripcion": "",
-      "entrega": 12000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 12000.0
     },
     {
       "nombre": "Bombilla bombi pop",
@@ -1586,16 +1566,6 @@
       "entrega": 15000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Freidora de aire Vitta 8L Digital",
-      "precio": 160000.0,
-      "categoria": "Electrodomesticos cocina",
-      "imagen_url": "imgs/Freidora de aire Vitta 8L.jpg",
-      "descripcion": "",
-      "entrega": 53000.0,
-      "cant_cuotas": 10,
-      "monto_cuota": 10700.0
     },
     {
       "nombre": "Ventilador de techo con luz y control remoto Vitta Acero",
@@ -2158,6 +2128,16 @@
       "monto_cuota": 10200.0
     },
     {
+      "nombre": "Licuadora Winco w1803",
+      "precio": 79000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Licuadora Winco w1803.jpeg",
+      "descripcion": "Con Jarra de vidrio",
+      "entrega": 26000.0,
+      "cant_cuotas": 5,
+      "monto_cuota": 10600.0
+    },
+    {
       "nombre": "Licuadora Winco w1802",
       "precio": 75000.0,
       "categoria": "Electrodomesticos cocina",
@@ -2169,23 +2149,23 @@
     },
     {
       "nombre": "Depiladora Winco w2840",
-      "precio": 29000.0,
+      "precio": 33000.0,
       "categoria": "Cuidado personal mujer",
       "imagen_url": "imgs/Depiladora Winco w2840.jpeg",
       "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 19000.0
+      "entrega": 11000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 11000.0
     },
     {
       "nombre": "Batidora de mano Winco w312",
-      "precio": 50000.0,
+      "precio": 54000.0,
       "categoria": "Electrodomesticos cocina",
       "imagen_url": "imgs/Batidora de mano Winco w312.jpeg",
       "descripcion": "",
-      "entrega": 16400.0,
+      "entrega": 17700.0,
       "cant_cuotas": 3,
-      "monto_cuota": 11200.0
+      "monto_cuota": 12100.0
     },
     {
       "nombre": "Auricular capibara con cartera",
@@ -2208,7 +2188,7 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Mesa de cafe",
+      "nombre": "Mesa de arrime",
       "precio": 45000.0,
       "categoria": "Muebles",
       "imagen_url": "imgs/Mesa auxiliar.jpeg",
@@ -2678,16 +2658,6 @@
       "monto_cuota": 15000.0
     },
     {
-      "nombre": "Set ollas mango desmontable 9pcs",
-      "precio": 199000.0,
-      "categoria": "Cocina y Bazar",
-      "imagen_url": "imgs/Set ollas mango desmontable 9 pcs.jpeg",
-      "descripcion": "en negro, 9 piezas",
-      "entrega": 65100.0,
-      "cant_cuotas": 13,
-      "monto_cuota": 10300.0
-    },
-    {
       "nombre": "Planchita de pelo W104",
       "precio": 42000.0,
       "categoria": "Cuidado personal mujer",
@@ -2696,6 +2666,16 @@
       "entrega": 14000.0,
       "cant_cuotas": 2,
       "monto_cuota": 14000.0
+    },
+    {
+      "nombre": "Bordeadora electrica Winco W9003",
+      "precio": 120000.0,
+      "categoria": "Herramientas electricas",
+      "imagen_url": "imgs/Bordeadora electrica winco.jpeg",
+      "descripcion": "",
+      "entrega": 40000.0,
+      "cant_cuotas": 8,
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Secador de pelo winco W4192",
@@ -2818,16 +2798,6 @@
       "monto_cuota": 13000.0
     },
     {
-      "nombre": "Pileta inflafle rectangular 305x183x56",
-      "precio": 170000.0,
-      "categoria": "Camping",
-      "imagen_url": "imgs/Pileta inflable rectangular 305x183x56.jpeg",
-      "descripcion": "",
-      "entrega": 55600.0,
-      "cant_cuotas": 11,
-      "monto_cuota": 10400.0
-    },
-    {
       "nombre": "Cabina de uñas 120W",
       "precio": 60000.0,
       "categoria": "Cuidado personal mujer",
@@ -2876,16 +2846,6 @@
       "entrega": 154800.0,
       "cant_cuotas": 16,
       "monto_cuota": 19700.0
-    },
-    {
-      "nombre": "Honor X5c",
-      "precio": 405000.0,
-      "categoria": "Celulares",
-      "imagen_url": "imgs/Honor X5c.jpeg",
-      "descripcion": "128gb",
-      "entrega": 133000.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 17000.0
     },
     {
       "nombre": "Silla Nordica",
@@ -3016,6 +2976,26 @@
       "entrega": 15000.0,
       "cant_cuotas": 2,
       "monto_cuota": 14500.0
+    },
+    {
+      "nombre": "Mesa de Luz Curvalba",
+      "precio": 163000.0,
+      "categoria": "Muebles",
+      "imagen_url": "imgs/Mesa de luz curvalba.jpeg",
+      "descripcion": "",
+      "entrega": 60000.0,
+      "cant_cuotas": 10,
+      "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Secaplatos 2 pisos OFERTA",
+      "precio": 10000.0,
+      "categoria": "Cocina y Bazar",
+      "imagen_url": "imgs/Secaplatos dos pisos.jpg",
+      "descripcion": "Detalles minimos ",
+      "entrega": 10000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
     }
   ]
 }
