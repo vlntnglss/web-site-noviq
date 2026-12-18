@@ -14,8 +14,8 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "18/12/2026 18:43",
-  "total_productos": 298,
+  "actualizado": "18/12/2026 19:02",
+  "total_productos": 311,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -1610,7 +1610,7 @@
     {
       "nombre": "Ventilador 30 pulgadas tipo industrial",
       "precio": 199000.0,
-      "categoria": "B6-Electrodomesticos Hogar",
+      "categoria": "Electrodomesticos Hogar",
       "imagen_url": "imgs/Ventilador 30 pulgadas.jpg",
       "descripcion": "",
       "entrega": 65100.0,
@@ -1680,7 +1680,7 @@
     {
       "nombre": "Freidora de aire Vitta 6,5L",
       "precio": 130000.0,
-      "categoria": "Electrodomesticos Hogar",
+      "categoria": "Electrodomesticos cocina",
       "imagen_url": "imgs/Freidora de aire Vitta 6,5L.jpeg",
       "descripcion": "",
       "entrega": 42800.0,
@@ -2996,6 +2996,136 @@
       "entrega": 10000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Ventilador winco W912",
+      "precio": 78000.0,
+      "categoria": "Electrodomesticos Hogar",
+      "imagen_url": "imgs/Ventilado winco 360 grados.jpeg",
+      "descripcion": "18\" con giro 360°",
+      "entrega": 25500.0,
+      "cant_cuotas": 5,
+      "monto_cuota": 10500.0
+    },
+    {
+      "nombre": "Ventilador winco W362",
+      "precio": 72000.0,
+      "categoria": "Electrodomesticos Hogar",
+      "imagen_url": "imgs/Ventilador winco W362.jpeg",
+      "descripcion": "16\" con dispositivo para pastillas repelentes",
+      "entrega": 24000.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 12000.0
+    },
+    {
+      "nombre": "Parlante winco W265X",
+      "precio": 330000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante winco W265X.jpeg",
+      "descripcion": "",
+      "entrega": 109200.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 13800.0
+    },
+    {
+      "nombre": "Parlante winco W273",
+      "precio": 360000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante winco W273.jpeg",
+      "descripcion": "",
+      "entrega": 118400.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 15100.0
+    },
+    {
+      "nombre": "Parlante winco W274",
+      "precio": 399000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante winco W274.jpeg",
+      "descripcion": "",
+      "entrega": 131800.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 16700.0
+    },
+    {
+      "nombre": "Parlante winco W248",
+      "precio": 330000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante winco W248.jpeg",
+      "descripcion": "",
+      "entrega": 109200.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 13800.0
+    },
+    {
+      "nombre": "Freidora horno winco W1128",
+      "precio": 250000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Freidora horno winco W1128.jpeg",
+      "descripcion": "Con accesorios",
+      "entrega": 82000.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 10500.0
+    },
+    {
+      "nombre": "Horno freidora winco W2902",
+      "precio": 230000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Horno freidora winco W2902.jpeg",
+      "descripcion": "",
+      "entrega": 75500.0,
+      "cant_cuotas": 15,
+      "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Freidora winco W132",
+      "precio": 119000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Freidora winco W132.jpeg",
+      "descripcion": "",
+      "entrega": 39200.0,
+      "cant_cuotas": 7,
+      "monto_cuota": 11400.0
+    },
+    {
+      "nombre": "Freidora winco W131",
+      "precio": 119000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Freidora winco W131.jpeg",
+      "descripcion": "",
+      "entrega": 39200.0,
+      "cant_cuotas": 7,
+      "monto_cuota": 11400.0
+    },
+    {
+      "nombre": "Horno freidora winco W904",
+      "precio": 225000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Horno freidora winco W904.jpeg",
+      "descripcion": "",
+      "entrega": 73500.0,
+      "cant_cuotas": 15,
+      "monto_cuota": 10100.0
+    },
+    {
+      "nombre": "Destapador eléctrico winco W4501",
+      "precio": 29000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Destapador eléctrico winco W4501.jpeg",
+      "descripcion": "Con accesorios",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 19000.0
+    },
+    {
+      "nombre": "Destapador eléctrico winco W4500",
+      "precio": 22000.0,
+      "categoria": "Electrodomesticos cocina",
+      "imagen_url": "imgs/Destapador eléctrico winco W4500.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12000.0
     }
   ]
 }
