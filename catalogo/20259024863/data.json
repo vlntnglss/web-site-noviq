@@ -14,7 +14,7 @@
     "hora_hasta": 20,
     "abierto": true
   },
-  "actualizado": "18/12/2026 19:02",
+  "actualizado": "21/12/2026 10:57",
   "total_productos": 311,
   "productos": [
     {
@@ -56,16 +56,6 @@
       "entrega": 12500.0,
       "cant_cuotas": 1,
       "monto_cuota": 12500.0
-    },
-    {
-      "nombre": "Tira de led blanca 5m",
-      "precio": 10000.0,
-      "categoria": "Electronicos",
-      "imagen_url": "imgs/Imagen de WhatsApp 2024-05-18 a las 11.18.53_97c9853d.jpg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
     },
     {
       "nombre": "Tira Neon 5mtr",
@@ -209,13 +199,23 @@
     },
     {
       "nombre": "Almohada Viscoelastica Recta",
-      "precio": 42000.0,
+      "precio": 48000.0,
       "categoria": "Blanqueria",
       "imagen_url": "imgs/Almohada viscoelastica recta.jpeg",
       "descripcion": "",
-      "entrega": 14000.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 14000.0
+      "entrega": 15900.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 10700.0
+    },
+    {
+      "nombre": "Cortina Black out textil",
+      "precio": 50000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Cortina black out textil.jpeg",
+      "descripcion": "",
+      "entrega": 16400.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 11200.0
     },
     {
       "nombre": "Cortina baño impresa",
@@ -258,24 +258,14 @@
       "monto_cuota": 10300.0
     },
     {
-      "nombre": "Sabana 2p Danubio",
-      "precio": 65000.0,
-      "categoria": "",
-      "imagen_url": "imgs/Sabana Danubio 2p.jpeg",
-      "descripcion": "",
-      "entrega": 21400.0,
-      "cant_cuotas": 4,
-      "monto_cuota": 10900.0
-    },
-    {
       "nombre": "Toallon de secado rapido grande",
-      "precio": 16000.0,
-      "categoria": "F5-Toallones y Toallas",
+      "precio": 20000.0,
+      "categoria": "Blanqueria",
       "imagen_url": "imgs/Toallon secado rapido.jpg",
       "descripcion": "",
-      "entrega": 16000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Botella Keep",
@@ -408,16 +398,6 @@
       "monto_cuota": 11700.0
     },
     {
-      "nombre": "Tira Led RGB",
-      "precio": 15000.0,
-      "categoria": "A9-Electronica Otros",
-      "imagen_url": "imgs/Imagen de WhatsApp 2024-04-30 a las 12.32.04_fab72e19.jpg",
-      "descripcion": "",
-      "entrega": 15000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
       "nombre": "Aroma para telas y ambientes",
       "precio": 6000.0,
       "categoria": "",
@@ -459,11 +439,11 @@
     },
     {
       "nombre": "Almohada Siliconada procol",
-      "precio": 12000.0,
+      "precio": 13000.0,
       "categoria": "Blanqueria",
       "imagen_url": "imgs/Imagen de WhatsApp 2024-03-18 a las 12.02.38_175092cf.jpg",
       "descripcion": "",
-      "entrega": 12000.0,
+      "entrega": 13000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -648,6 +628,16 @@
       "monto_cuota": 12000.0
     },
     {
+      "nombre": "Mantel de tela 2m",
+      "precio": 16000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Mantel de tela.jpg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
       "nombre": "Batidora de mano con bowl Winco W303",
       "precio": 99000.0,
       "categoria": "Electrodomesticos cocina",
@@ -716,6 +706,16 @@
       "entrega": 14000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Cubrecama Kinoto 2P",
+      "precio": 52000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Cubrecama Danubio 2p.jpg",
+      "descripcion": "",
+      "entrega": 17200.0,
+      "cant_cuotas": 3,
+      "monto_cuota": 11600.0
     },
     {
       "nombre": "matero palma",
@@ -906,6 +906,16 @@
       "entrega": 15100.0,
       "cant_cuotas": 3,
       "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Juego de toalla y toallon Arcoiris",
+      "precio": 40000.0,
+      "categoria": "F5-Toallones y Toallas",
+      "imagen_url": "imgs/Toalla y toallon Fantasia.jpg",
+      "descripcion": "",
+      "entrega": 13200.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13400.0
     },
     {
       "nombre": "Vaso termico de cafe",
@@ -1588,6 +1598,16 @@
       "monto_cuota": 10400.0
     },
     {
+      "nombre": "Pileta MOR 1500L",
+      "precio": 150000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta Mor 1500L.jpg",
+      "descripcion": "1,89 x 1,89 x 42cm ",
+      "entrega": 50000.0,
+      "cant_cuotas": 10,
+      "monto_cuota": 10000.0
+    },
+    {
       "nombre": "Camara infantil",
       "precio": 20000.0,
       "categoria": "",
@@ -1616,6 +1636,16 @@
       "entrega": 65100.0,
       "cant_cuotas": 13,
       "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Pileta MOR 3000 L",
+      "precio": 306000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta mor 3000l.jpg",
+      "descripcion": "3,20 x 1,64 x 48cm",
+      "entrega": 101200.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 12800.0
     },
     {
       "nombre": "Carpa 3 personas 2,00x1,50x1,15",
@@ -1838,16 +1868,6 @@
       "monto_cuota": 12000.0
     },
     {
-      "nombre": "Vaso quencher con parlante",
-      "precio": 32000.0,
-      "categoria": "C9-Termos",
-      "imagen_url": "imgs/Vaso quencher con parlante.jpg",
-      "descripcion": "",
-      "entrega": 10600.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 10700.0
-    },
-    {
       "nombre": "Soporte tv fijo chico 14\"- 42\"",
       "precio": 7000.0,
       "categoria": "A7-Televisores",
@@ -1856,16 +1876,6 @@
       "entrega": 7000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Funda de silla X6",
-      "precio": 60000.0,
-      "categoria": "Blanqueria",
-      "imagen_url": "imgs/Funda de silla.jpg",
-      "descripcion": "",
-      "entrega": 20000.0,
-      "cant_cuotas": 4,
-      "monto_cuota": 10000.0
     },
     {
       "nombre": "Cortador manual de verduras",
@@ -2648,16 +2658,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Set condimentero aceitero",
-      "precio": 25000.0,
-      "categoria": "Cocina y Bazar",
-      "imagen_url": "imgs/Set condimentero aceitero 5 pcs.jpeg",
-      "descripcion": "5 piezas",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 15000.0
-    },
-    {
       "nombre": "Planchita de pelo W104",
       "precio": 42000.0,
       "categoria": "Cuidado personal mujer",
@@ -2699,13 +2699,13 @@
     },
     {
       "nombre": "Funda para sillon 1 cuerpo",
-      "precio": 46000.0,
+      "precio": 36000.0,
       "categoria": "Blanqueria",
       "imagen_url": "imgs/funda sillon 1 cuerpo.jpeg",
       "descripcion": "",
-      "entrega": 15100.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 10300.0
+      "entrega": 12000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Mantel simil lino",
@@ -2728,7 +2728,7 @@
       "monto_cuota": 26400.0
     },
     {
-      "nombre": "Amaca colgante con almohadones",
+      "nombre": "Hamaca colgante con almohadones",
       "precio": 459000.0,
       "categoria": "Muebles",
       "imagen_url": "imgs/Amaca colgante.jpeg",
@@ -2826,26 +2826,6 @@
       "entrega": 16000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Pileta infantil",
-      "precio": 16000.0,
-      "categoria": "Camping",
-      "imagen_url": "imgs/Pileta infantil.jpeg",
-      "descripcion": "",
-      "entrega": 16000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Honor X6d",
-      "precio": 470000.0,
-      "categoria": "Celulares",
-      "imagen_url": "imgs/Honor X6d.jpeg",
-      "descripcion": "256gb",
-      "entrega": 154800.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 19700.0
     },
     {
       "nombre": "Silla Nordica",
@@ -3038,16 +3018,6 @@
       "monto_cuota": 15100.0
     },
     {
-      "nombre": "Parlante winco W274",
-      "precio": 399000.0,
-      "categoria": "Audio",
-      "imagen_url": "imgs/Parlante winco W274.jpeg",
-      "descripcion": "",
-      "entrega": 131800.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 16700.0
-    },
-    {
       "nombre": "Parlante winco W248",
       "precio": 330000.0,
       "categoria": "Audio",
@@ -3126,6 +3096,36 @@
       "entrega": 10000.0,
       "cant_cuotas": 1,
       "monto_cuota": 12000.0
+    },
+    {
+      "nombre": "Pileta MOR 1000L",
+      "precio": 116000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta MOR 1000L.jpeg",
+      "descripcion": "1,89 x 1,26 x 42cm",
+      "entrega": 38300.0,
+      "cant_cuotas": 7,
+      "monto_cuota": 11100.0
+    },
+    {
+      "nombre": "Pileta MOR 2000L",
+      "precio": 250000.0,
+      "categoria": "Camping",
+      "imagen_url": "imgs/Pileta MOR 2000L.jpeg",
+      "descripcion": "2,11 x 1,64 x 58cm",
+      "entrega": 82000.0,
+      "cant_cuotas": 16,
+      "monto_cuota": 10500.0
+    },
+    {
+      "nombre": "Mantel de tela 2,5m",
+      "precio": 20000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Mantel de tela.jpg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 10000.0
     }
   ]
 }
