@@ -12,10 +12,10 @@
     "costo_envio": 0.0,
     "hora_desde": 9,
     "hora_hasta": 20,
-    "abierto": true
+    "abierto": false
   },
-  "actualizado": "21/12/2026 10:57",
-  "total_productos": 311,
+  "actualizado": "22/12/2026 20:58",
+  "total_productos": 326,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -108,16 +108,6 @@
       "monto_cuota": 10300.0
     },
     {
-      "nombre": "Ventilador 3 en 1 18",
-      "precio": 78000.0,
-      "categoria": "Electrodomesticos Hogar",
-      "imagen_url": "imgs/Ventilador 3 en 1 118.jpeg",
-      "descripcion": "",
-      "entrega": 25500.0,
-      "cant_cuotas": 5,
-      "monto_cuota": 10500.0
-    },
-    {
       "nombre": "Mate Criollo",
       "precio": 25000.0,
       "categoria": "Termos y Mates",
@@ -174,16 +164,6 @@
       "imagen_url": "imgs/Pelota ade Futbol.jpg",
       "descripcion": "",
       "entrega": 17000.0,
-      "cant_cuotas": 0,
-      "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Velador Estrellas",
-      "precio": 12000.0,
-      "categoria": "B1-Niños",
-      "imagen_url": "imgs/Velador Estrellas.jpg",
-      "descripcion": "",
-      "entrega": 12000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
     },
@@ -256,6 +236,16 @@
       "entrega": 15100.0,
       "cant_cuotas": 3,
       "monto_cuota": 10300.0
+    },
+    {
+      "nombre": "Sabana 2p Danubio",
+      "precio": 65000.0,
+      "categoria": "",
+      "imagen_url": "imgs/Sabana Danubio 2p.jpeg",
+      "descripcion": "",
+      "entrega": 21400.0,
+      "cant_cuotas": 4,
+      "monto_cuota": 10900.0
     },
     {
       "nombre": "Toallon de secado rapido grande",
@@ -344,8 +334,8 @@
       "imagen_url": "imgs/Matero caja Premium.jpg",
       "descripcion": "",
       "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 19000.0
+      "cant_cuotas": 2,
+      "monto_cuota": 9500.0
     },
     {
       "nombre": "Mate Pampa Chico",
@@ -566,16 +556,6 @@
       "entrega": 16400.0,
       "cant_cuotas": 3,
       "monto_cuota": 11200.0
-    },
-    {
-      "nombre": "Reposeras 5 Posiciones",
-      "precio": 56000.0,
-      "categoria": "",
-      "imagen_url": "imgs/Reposeras 5 posiciones.jpg",
-      "descripcion": "",
-      "entrega": 18500.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 12500.0
     },
     {
       "nombre": "Cable HDMI a mini HDMI",
@@ -1099,13 +1079,13 @@
     },
     {
       "nombre": "Cepillo Alisador",
-      "precio": 24000.0,
+      "precio": 22000.0,
       "categoria": "B2-Cuidado Personal Mujer",
       "imagen_url": "imgs/Cepillo Alisador.jpg",
       "descripcion": "",
       "entrega": 10000.0,
       "cant_cuotas": 1,
-      "monto_cuota": 14000.0
+      "monto_cuota": 12000.0
     },
     {
       "nombre": "Tetera ceramica",
@@ -1508,16 +1488,6 @@
       "monto_cuota": 10000.0
     },
     {
-      "nombre": "Carpa Autoarmable 4 personas 2,05x2,05x1,35",
-      "precio": 90000.0,
-      "categoria": "C7-Carpas",
-      "imagen_url": "imgs/Carpa Automatica.jpg",
-      "descripcion": "",
-      "entrega": 30000.0,
-      "cant_cuotas": 6,
-      "monto_cuota": 10000.0
-    },
-    {
       "nombre": "Colchon inflable 2p con inflador",
       "precio": 90000.0,
       "categoria": "C8-Jardin y Camping Otros",
@@ -1816,16 +1786,6 @@
       "entrega": 9000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
-    },
-    {
-      "nombre": "Juego de cubiertos Carol 24 p",
-      "precio": 40000.0,
-      "categoria": "D7-Cubiertos",
-      "imagen_url": "imgs/Juego de cubiertos carol 24p.jpg",
-      "descripcion": "",
-      "entrega": 13200.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 13400.0
     },
     {
       "nombre": "Vaso Durax 400cc x4",
@@ -2256,6 +2216,16 @@
       "entrega": 12000.0,
       "cant_cuotas": 0,
       "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Cesto de ropa de tela",
+      "precio": 20000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Canasto de ropa de tela.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 10000.0
     },
     {
       "nombre": "Aspiradora sansei 10Litros",
@@ -2689,13 +2659,13 @@
     },
     {
       "nombre": "Licuadora de mano Winco W1016",
-      "precio": 68000.0,
+      "precio": 70000.0,
       "categoria": "Electrodomesticos cocina",
       "imagen_url": "imgs/Licuadora de mano w1016.jpeg",
       "descripcion": "Incluye accesorios",
-      "entrega": 22400.0,
+      "entrega": 23200.0,
       "cant_cuotas": 4,
-      "monto_cuota": 11400.0
+      "monto_cuota": 11700.0
     },
     {
       "nombre": "Funda para sillon 1 cuerpo",
@@ -2978,16 +2948,6 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Ventilador winco W912",
-      "precio": 78000.0,
-      "categoria": "Electrodomesticos Hogar",
-      "imagen_url": "imgs/Ventilado winco 360 grados.jpeg",
-      "descripcion": "18\" con giro 360°",
-      "entrega": 25500.0,
-      "cant_cuotas": 5,
-      "monto_cuota": 10500.0
-    },
-    {
       "nombre": "Ventilador winco W362",
       "precio": 72000.0,
       "categoria": "Electrodomesticos Hogar",
@@ -3126,6 +3086,196 @@
       "entrega": 10000.0,
       "cant_cuotas": 1,
       "monto_cuota": 10000.0
+    },
+    {
+      "nombre": "Luz solar con herramientas",
+      "precio": 35000.0,
+      "categoria": "Herramientas",
+      "imagen_url": "imgs/Luz solar con herramientas.jpeg",
+      "descripcion": "",
+      "entrega": 11600.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 11700.0
+    },
+    {
+      "nombre": "Linterna + luz solar con herramientas",
+      "precio": 40000.0,
+      "categoria": "Herramientas",
+      "imagen_url": "imgs/Linterna y luz con herramientas.jpeg",
+      "descripcion": "",
+      "entrega": 13200.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13400.0
+    },
+    {
+      "nombre": "Vetilador humidificador Cat",
+      "precio": 33000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Ventilador humidificador cat.jpeg",
+      "descripcion": "",
+      "entrega": 11000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 11000.0
+    },
+    {
+      "nombre": "Ventilador vertical doble",
+      "precio": 36000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/ventilador vertical doble.jpeg",
+      "descripcion": "",
+      "entrega": 12000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 12000.0
+    },
+    {
+      "nombre": "Linterna laser con luz lateral",
+      "precio": 42000.0,
+      "categoria": "Herramientas",
+      "imagen_url": "imgs/Linterna laser.jpeg",
+      "descripcion": "",
+      "entrega": 14000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 14000.0
+    },
+    {
+      "nombre": "Individual de mesa nordico",
+      "precio": 3000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Individual de mesa nordico.jpeg",
+      "descripcion": "Se vende individual",
+      "entrega": 3000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Parlante astronauta",
+      "precio": 28000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Parlante astronauta.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 18000.0
+    },
+    {
+      "nombre": "Parlante astronauta osito",
+      "precio": 24000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Parlante astronauta osito.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 14000.0
+    },
+    {
+      "nombre": "Parlante Loudspeaker",
+      "precio": 22000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Parlante loudspeaker.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12000.0
+    },
+    {
+      "nombre": "Parlante Magsafe",
+      "precio": 26000.0,
+      "categoria": "Audio",
+      "imagen_url": "imgs/Parlante magsafe iphone.jpeg",
+      "descripcion": "para iphone",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 16000.0
+    },
+    {
+      "nombre": "Cortina de baño",
+      "precio": 10000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Cortina de baño.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Termo piturrito + mate",
+      "precio": 40000.0,
+      "categoria": "Cocina y Bazar",
+      "imagen_url": "imgs/Termo piturrito y mate.jpeg",
+      "descripcion": "",
+      "entrega": 13200.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 13400.0
+    },
+    {
+      "nombre": "Vaso quencher con colgante",
+      "precio": 26000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Vaso quencher con colgante.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 16000.0
+    },
+    {
+      "nombre": "Vaso con personajes + parlante",
+      "precio": 28000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Vaso personajes con parlante.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 18000.0
+    },
+    {
+      "nombre": "Perfume Mystical",
+      "precio": 16000.0,
+      "categoria": "Cuidado Personal",
+      "imagen_url": "imgs/Perfume Mystical.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Perfume Only You",
+      "precio": 8000.0,
+      "categoria": "Cuidado Personal",
+      "imagen_url": "",
+      "descripcion": "Solo de contado",
+      "entrega": 8000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Perfume Dorrcarr",
+      "precio": 9000.0,
+      "categoria": "Cuidado Personal",
+      "imagen_url": "",
+      "descripcion": "Solo de contado",
+      "entrega": 9000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
+    },
+    {
+      "nombre": "Ventilador doble horizontal",
+      "precio": 42000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Ventilador horizontal doble.jpeg",
+      "descripcion": "",
+      "entrega": 14000.0,
+      "cant_cuotas": 2,
+      "monto_cuota": 14000.0
+    },
+    {
+      "nombre": "Mochilas",
+      "precio": 22000.0,
+      "categoria": "Blanqueria",
+      "imagen_url": "imgs/Mochila matera.jpeg",
+      "descripcion": "",
+      "entrega": 10000.0,
+      "cant_cuotas": 1,
+      "monto_cuota": 12000.0
     }
   ]
 }
