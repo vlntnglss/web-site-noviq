@@ -14,7 +14,7 @@
     "hora_hasta": 20,
     "abierto": false
   },
-  "actualizado": "22/12/2026 20:58",
+  "actualizado": "22/12/2026 21:02",
   "total_productos": 326,
   "productos": [
     {
@@ -3238,10 +3238,10 @@
       "monto_cuota": 0.0
     },
     {
-      "nombre": "Perfume Only You",
+      "nombre": "Perfume OnlYou",
       "precio": 8000.0,
       "categoria": "Cuidado Personal",
-      "imagen_url": "",
+      "imagen_url": "imgs/Linea ONLYOU.jpeg",
       "descripcion": "Solo de contado",
       "entrega": 8000.0,
       "cant_cuotas": 0,
@@ -3251,7 +3251,7 @@
       "nombre": "Perfume Dorrcarr",
       "precio": 9000.0,
       "categoria": "Cuidado Personal",
-      "imagen_url": "",
+      "imagen_url": "imgs/Linea DORRCARR.jpeg",
       "descripcion": "Solo de contado",
       "entrega": 9000.0,
       "cant_cuotas": 0,
