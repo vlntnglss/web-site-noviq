@@ -12,10 +12,10 @@
     "costo_envio": 0.0,
     "hora_desde": 9,
     "hora_hasta": 20,
-    "abierto": false
+    "abierto": true
   },
-  "actualizado": "22/12/2026 21:02",
-  "total_productos": 326,
+  "actualizado": "23/12/2026 18:31",
+  "total_productos": 321,
   "productos": [
     {
       "nombre": "Auricular Samsung cable",
@@ -638,16 +638,6 @@
       "monto_cuota": 10700.0
     },
     {
-      "nombre": "Depiladora Winco W107",
-      "precio": 56000.0,
-      "categoria": "B2-Cuidado Personal Mujer",
-      "imagen_url": "imgs/depiladora winco.jpg",
-      "descripcion": "",
-      "entrega": 18500.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 12500.0
-    },
-    {
       "nombre": "Planchita de Nano Titanium W100",
       "precio": 58000.0,
       "categoria": "",
@@ -938,16 +928,6 @@
       "monto_cuota": 10000.0
     },
     {
-      "nombre": "Mate imperial alpaca",
-      "precio": 40000.0,
-      "categoria": "D1-Mates",
-      "imagen_url": "imgs/Mate imperial Alpaca.jpg",
-      "descripcion": "",
-      "entrega": 13200.0,
-      "cant_cuotas": 2,
-      "monto_cuota": 13400.0
-    },
-    {
       "nombre": "Mate Imperial algarrobo",
       "precio": 32000.0,
       "categoria": "D1-Mates",
@@ -1076,16 +1056,6 @@
       "entrega": 11600.0,
       "cant_cuotas": 2,
       "monto_cuota": 11700.0
-    },
-    {
-      "nombre": "Cepillo Alisador",
-      "precio": 22000.0,
-      "categoria": "B2-Cuidado Personal Mujer",
-      "imagen_url": "imgs/Cepillo Alisador.jpg",
-      "descripcion": "",
-      "entrega": 10000.0,
-      "cant_cuotas": 1,
-      "monto_cuota": 12000.0
     },
     {
       "nombre": "Tetera ceramica",
@@ -1608,16 +1578,6 @@
       "monto_cuota": 10300.0
     },
     {
-      "nombre": "Pileta MOR 3000 L",
-      "precio": 306000.0,
-      "categoria": "Camping",
-      "imagen_url": "imgs/Pileta mor 3000l.jpg",
-      "descripcion": "3,20 x 1,64 x 48cm",
-      "entrega": 101200.0,
-      "cant_cuotas": 16,
-      "monto_cuota": 12800.0
-    },
-    {
       "nombre": "Carpa 3 personas 2,00x1,50x1,15",
       "precio": 50000.0,
       "categoria": "C7-Carpas",
@@ -1706,16 +1666,6 @@
       "entrega": 14700.0,
       "cant_cuotas": 3,
       "monto_cuota": 10100.0
-    },
-    {
-      "nombre": "Afeitadora profesional Winco W830",
-      "precio": 54000.0,
-      "categoria": "cuidado personal Hombre",
-      "imagen_url": "imgs/afeitadora Profesional winco w830.jpeg",
-      "descripcion": "",
-      "entrega": 17700.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 12100.0
     },
     {
       "nombre": "Adaptador enchufe universal nivhus",
@@ -2558,16 +2508,6 @@
       "monto_cuota": 10700.0
     },
     {
-      "nombre": "Smartwatch y Auricular",
-      "precio": 48000.0,
-      "categoria": "Audio",
-      "imagen_url": "imgs/Smartwach y auricular.jpeg",
-      "descripcion": "",
-      "entrega": 15900.0,
-      "cant_cuotas": 3,
-      "monto_cuota": 10700.0
-    },
-    {
       "nombre": "Mesa plegable chica",
       "precio": 25000.0,
       "categoria": "",
@@ -3108,7 +3048,7 @@
       "monto_cuota": 13400.0
     },
     {
-      "nombre": "Vetilador humidificador Cat",
+      "nombre": "Ventilador humidificador Cat",
       "precio": 33000.0,
       "categoria": "Niños",
       "imagen_url": "imgs/Ventilador humidificador cat.jpeg",
@@ -3276,6 +3216,16 @@
       "entrega": 10000.0,
       "cant_cuotas": 1,
       "monto_cuota": 12000.0
+    },
+    {
+      "nombre": "Mini ventilador con lampara",
+      "precio": 16000.0,
+      "categoria": "Niños",
+      "imagen_url": "imgs/Mini ventilador con lampara.jpeg",
+      "descripcion": "",
+      "entrega": 16000.0,
+      "cant_cuotas": 0,
+      "monto_cuota": 0.0
     }
   ]
 }
